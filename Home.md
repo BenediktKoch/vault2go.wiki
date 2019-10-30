@@ -14,3 +14,6 @@ vault2go.sh generates a standalone.xml with encryped passwords.
 
 All you need to do is to activate the generated standalone.xml. 
 
+And here we go for encryption:
+
+`dasdf`
