@@ -8,5 +8,7 @@ and perform multiple [steps](https://access.redhat.com/documentation/enus/jboss_
 
 That's why in nearly every jboss configuration, there are cleartext passwords.
 
-vault2go.sh automates the process and generates a standalone.xml with encryped passwords.
+vault2go.sh automates the process of encryption and generates a standalone.xml with encryped passwords.
+
+All you need to do is to activate the generated standalone.xml. 
 
