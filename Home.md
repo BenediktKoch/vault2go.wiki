@@ -4,13 +4,15 @@ The mission of this project: make the jboss vault process simple
 
 To encrypt cleartext passwords, you have to use multiple tools (vault, keytool) 
 
-and perform multiple [steps](https://access.redhat.com/documentation/enus/jboss_enterprise_application_platform/6.1/html/security_guide/create_a_java_keystore_to_store_sensitive_strings). That's why in nearly every jboss configuration, there are cleartext passwords.
+and perform multiple [steps](https://access.redhat.com/documentation/enus/jboss_enterprise_application_platform/6.1/html/security_guide/create_a_java_keystore_to_store_sensitive_strings). 
 
-vault2go.sh automates the process of encryption.
+With vault2go.sh, a standalone.xml with encrypted passwords is ready-to-go with 2 steps:
 
-vault2go.sh generates a ready-to-go standalone.xml with encryped passwords.
+1. `vault2go.sh  /home/myuser/jboss   oracle_pw   Tz5ok2p`
+2. `cp VAULT.standalone.xml standalone.xml`
 
-### Encryption
+
+### Encryption 
 In the following example, we need to encrypt the oracle database password.
 
 `vault2go.sh  /home/myuser/jboss   oracle_pw   Tz5ok2p`
