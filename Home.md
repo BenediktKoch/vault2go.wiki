@@ -25,7 +25,7 @@ That's all. Encryption is done.
 
 ### Activate new standalone.xml
 The password for the oracle database user is now encrypted. 
-In /home/myuser/jboss/standalone/configuration there are three new files:
+In JBoss configuration directory you will find 3 new files:
 
 1. VAULT.standalone.xml
 2. VAULT.keystore
