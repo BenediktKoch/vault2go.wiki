@@ -1,4 +1,4 @@
-# Welcome to the vault2go wiki!
+# Welcome to the vault2go
 
 The mission of this project: make the vault process simple
 
