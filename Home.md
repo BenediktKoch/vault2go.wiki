@@ -34,7 +34,7 @@ In /home/myuser/jboss/standalone/configuration there are three new files:
 
 All you have to do: `cp VAULT.standalone.xml standalone.xml`
 
-### Check encryption in case of touble
+### Check encryption in case of trouble
 Check encrytion with this command:
 
 `vault2go.sh /home/myuser/jboss  oracle_pw`
