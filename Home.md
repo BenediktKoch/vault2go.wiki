@@ -30,4 +30,11 @@ In /home/myuser/jboss/standalone/configuration there are three new files:
 
 1. VAULT.standalone.xml
 2. VAULT.keystore
-3. VAULT.
+3. VAULT.dat
+
+All you have to do: `cp VAULT.standalone.xml standalone.xml`
+
+### Check encryption in case of touble
+Check encrytion with this command:
+
+  
