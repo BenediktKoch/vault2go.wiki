@@ -16,7 +16,7 @@ All you need to do is to activate the generated standalone.xml.
 
 And here we go for encryption:
 
-`vault2go.sh /home/myuser/jboss oracle_pw Tz5ok2p`
+`vault2go.sh  /home/myuser/jboss   oracle_pw   Tz5ok2p`
 
 1. parameter is the JBOSS_HOME directory
 2. parameter is an alias to identify the password
