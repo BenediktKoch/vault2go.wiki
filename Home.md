@@ -16,4 +16,6 @@ All you need to do is to activate the generated standalone.xml.
 
 And here we go for encryption:
 
-`dasdf`
+`vault2go.sh /home/myuser/jboss oracle_pw Tz5ok2p`
+
+In `/home/myuser/jboss/standalone/configuration/VAULT.standalone.xml` the password for the oracle database user is now encrypted. 
