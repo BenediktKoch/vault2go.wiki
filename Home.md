@@ -22,4 +22,12 @@ And here we go for encryption:
 2. parameter is an alias to identify the password
 3. parameter is the cleartext password
 
-In `/home/myuser/jboss/standalone/configuration/VAULT.standalone.xml` the password for the oracle database user is now encrypted. 
+That's all. Encryption is done.
+
+### Activate new standalone.xml
+The password for the oracle database user is now encrypted. 
+In /home/myuser/jboss/standalone/configuration there are three new files:
+
+1. VAULT.standalone.xml
+2. VAULT.keystore
+3. VAULT.
