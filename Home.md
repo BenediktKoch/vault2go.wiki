@@ -12,8 +12,6 @@ vault2go.sh automates the process of encryption.
 
 vault2go.sh generates a standalone.xml with encryped passwords.
 
-All you need to do is to activate the generated standalone.xml. 
-
 ### Encryption
 
 `vault2go.sh  /home/myuser/jboss   oracle_pw   Tz5ok2p`
