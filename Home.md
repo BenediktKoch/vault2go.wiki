@@ -18,4 +18,8 @@ And here we go for encryption:
 
 `vault2go.sh /home/myuser/jboss oracle_pw Tz5ok2p`
 
+1. parameter is the JBOSS_HOME directory
+2. parameter is an alias to identify the password
+3. parameter is the cleartext password
+
 In `/home/myuser/jboss/standalone/configuration/VAULT.standalone.xml` the password for the oracle database user is now encrypted. 
