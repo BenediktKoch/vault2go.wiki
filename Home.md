@@ -37,4 +37,6 @@ All you have to do: `cp VAULT.standalone.xml standalone.xml`
 ### Check encryption in case of touble
 Check encrytion with this command:
 
-  
+`vault2go.sh /home/myuser/jboss  oracle_pw`
+
+The output should be something like `Tz5ok2p` :-)
