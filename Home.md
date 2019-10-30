@@ -10,7 +10,7 @@ That's why in nearly every jboss configuration, there are cleartext passwords.
 
 vault2go.sh automates the process of encryption.
 
-vault2go.sh generates a standalone.xml with encryped passwords.
+vault2go.sh generates a ready-to-go standalone.xml with encryped passwords.
 
 ### Encryption
 In the following example, we need to encrypt the oracle database password.
